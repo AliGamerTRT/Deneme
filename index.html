@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>Neden Kötü Şeyleri Daha Çok Düşünürüz? — Kâğıt Poster</title>
+<style>
+@font-face{font-family:Anton;src:url(assets/fonts/anton-latin-ext-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Oswald;src:url(assets/fonts/oswald-latin-ext-500-normal.woff2) format("woff2");font-weight:500}
+@font-face{font-family:Oswald;src:url(assets/fonts/oswald-latin-ext-600-normal.woff2) format("woff2");font-weight:600}
+@font-face{font-family:Archivo;src:url(assets/fonts/archivo-latin-ext-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Archivo;src:url(assets/fonts/archivo-latin-ext-600-normal.woff2) format("woff2");font-weight:600}
+:root{--paper:#F3F0E6;--ink:#111410;--olive:#68725F;--lime:#D5FA73}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#23261f;height:100%}
+body{font-family:Archivo,sans-serif;color:var(--ink);overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;margin:0 auto;background:var(--paper);overflow:hidden}
+#camera{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden}
+.scene svg{position:absolute;inset:0;width:1080px;height:1920px}
+.dark{background:var(--ink);color:var(--paper)}
+/* ---------- typography ---------- */
+.h-anton{font-family:Anton,sans-serif;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+.lab{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.22em;font-weight:600}
+.stamp{opacity:0;will-change:transform,opacity}
+.pop{opacity:0;will-change:transform,opacity}
+.tb{transform-box:fill-box;transform-origin:center}
+/* ---------- fixed poster furniture ---------- */
+#grain{position:absolute;inset:0;background:url(assets/grain.png) repeat;opacity:.55;mix-blend-mode:multiply;pointer-events:none;z-index:50}
+#frame{position:absolute;inset:0;pointer-events:none;z-index:60}
+#frame .border{position:absolute;inset:34px;border:3px solid var(--ink)}
+#frame .corner{position:absolute;width:34px;height:34px;border:0 solid var(--ink)}
+#frame .c-tl{top:18px;left:18px;border-top-width:3px;border-left-width:3px}
+#frame .c-tr{top:18px;right:18px;border-top-width:3px;border-right-width:3px}
+#frame .c-bl{bottom:18px;left:18px;border-bottom-width:3px;border-left-width:3px}
+#frame .c-br{bottom:18px;right:18px;border-bottom-width:3px;border-right-width:3px}
+#frameTop{position:absolute;top:52px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:baseline}
+#frameTop .lab{font-size:19px}
+#sceneNo{position:absolute;right:64px;bottom:50px;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.2em;font-size:19px}
+#frame.onDark .border{border-color:var(--paper)}
+#frame.onDark .corner{border-color:var(--paper)}
+#frame.onDark .lab,#frame.onDark #sceneNo{color:var(--paper)}
+.muted{color:var(--olive)}
+#frame.onDark .muted{color:var(--lime)}
+/* ---------- preview UI ---------- */
+#ui{position:absolute;left:0;right:0;bottom:0;z-index:70;display:flex;gap:14px;align-items:center;padding:14px 20px;background:rgba(17,20,16,.92);color:var(--paper);font-size:14px}
+#ui button{background:var(--lime);color:var(--ink);border:0;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.08em;padding:9px 18px;cursor:pointer;text-transform:uppercase}
+#ui input[type=range]{flex:1;accent-color:var(--lime)}
+body.capture #ui{display:none}
+body.capture{cursor:none}
+ text{user-select:none}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="camera">
+
+    <!-- ============ S1 · TITLE / HEAD ============ -->
+    <section class="scene" id="s1">
+      <div class="h-anton stamp" data-stamp="0.02" style="position:absolute;left:88px;top:146px;font-size:158px">NEDEN</div>
+      <div id="s1bar" class="stamp" data-stamp="0.26" style="position:absolute;left:84px;top:320px;width:792px;height:158px;background:var(--ink)">
+        <div class="h-anton" style="color:var(--paper);font-size:96px;padding:26px 0 0 28px">KÖTÜ ŞEYLERİ</div>
+        <div style="position:absolute;right:30px;top:58px;width:34px;height:34px;border-radius:50%;background:var(--lime)"></div>
+      </div>
+      <div class="h-anton stamp" data-stamp="1.10" style="position:absolute;left:88px;top:514px;font-size:158px">DAHA ÇOK</div>
+      <div class="h-anton stamp" data-stamp="1.56" style="position:absolute;left:88px;top:688px;font-size:133px">DÜŞÜNÜRÜZ<span style="color:var(--olive)">?</span></div>
+      <div class="stamp" data-stamp="1.90" style="position:absolute;left:92px;top:864px;width:340px;height:14px;background:var(--lime)"></div>
+      <svg viewBox="0 0 1080 1920">
+        <g id="s1cloud" class="tb">
+          <circle cx="668" cy="905" r="62" fill="#111410"/><circle cx="730" cy="878" r="80" fill="#111410"/>
+          <circle cx="800" cy="908" r="58" fill="#111410"/><rect x="606" y="900" width="252" height="62" fill="#111410"/>
+          <circle id="s1dot" cx="732" cy="902" r="17" fill="#D5FA73"/>
+          <path d="M732 962 L716 1006 L748 1006 Z" fill="#111410"/>
+        </g>
+        <g class="headSlot" data-head transform="translate(228,1010)"></g>
+      </svg>
+      <div class="lab stamp" data-stamp="2.80" style="position:absolute;left:92px;bottom:118px;font-size:24px;color:var(--olive)">Hiç fark ettin mi?</div>
+    </section>
+
+    <!-- ============ S2 · GOOD DAY / ONE BAD WORD ============ -->
+    <section class="scene" id="s2">
+      <div class="lab stamp" data-stamp="4.30" style="position:absolute;left:88px;top:150px;font-size:23px;color:var(--olive)">Gün içinde</div>
+      <div class="h-anton stamp" data-stamp="4.56" style="position:absolute;left:88px;top:188px;font-size:82px">ONLARCA GÜZEL ŞEY</div>
+      <svg viewBox="0 0 1080 1920">
+        <g id="s2sun">
+          <circle cx="540" cy="742" r="238" fill="#68725F"/>
+          <circle cx="540" cy="742" r="238" fill="none" stroke="#111410" stroke-width="3"/>
+          <g id="s2marks"></g>
+        </g>
+        <g id="s2bubble" class="tb">
+          <path d="M290 1090 L790 1090 L790 1306 L520 1306 L430 1402 L442 1306 L290 1306 Z" fill="#111410"/>
+          <circle cx="540" cy="1198" r="44" fill="#D5FA73"/>
+          <path d="M540 1168 L540 1214 M540 1228 L540 1232" stroke="#111410" stroke-width="13" stroke-linecap="round"/>
+        </g>
+        <g id="s2clock" class="tb">
+          <circle cx="540" cy="1610" r="126" fill="#F3F0E6" stroke="#111410" stroke-width="16"/>
+          <circle cx="540" cy="1610" r="10" fill="#111410"/>
+          <g id="s2min"><path d="M540 1610 L540 1514" stroke="#111410" stroke-width="13" stroke-linecap="round"/></g>
+          <g id="s2hour"><path d="M540 1610 L600 1648" stroke="#111410" stroke-width="16" stroke-linecap="round"/></g>
+        </g>
+      </svg>
+      <div class="h-anton stamp" data-stamp="7.60" style="position:absolute;left:0;right:0;top:1408px;text-align:center;font-size:72px">BİR KÖTÜ SÖZ</div>
+    </section>
+
+    <!-- ============ S3 · BRAIN (DARK) ============ -->
+    <section class="scene dark" id="s3">
+      <div class="lab stamp" data-stamp="11.30" style="position:absolute;left:0;right:0;top:172px;text-align:center;font-size:24px;color:var(--lime)">Peki neden?</div>
+      <svg viewBox="0 0 1080 1920">
+        <g transform="translate(90,548) scale(1.22)">
+          <g id="s3beam" class="tb" opacity="0">
+            <polygon points="472,305 268,-10 676,-10" fill="#D5FA73" opacity=".15"/>
+          </g>
+          <path id="s3outline" d="M120 330 C60 300 70 210 140 190 C130 110 230 70 300 105 C340 45 460 50 495 110 C575 75 665 135 650 210 C715 235 720 330 660 360 C675 440 590 495 520 465 C470 525 340 525 295 465 C210 500 120 445 120 360 Z"
+            fill="#111410" stroke="#F3F0E6" stroke-width="9" stroke-linejoin="round"/>
+          <g id="s3gyri" fill="none" stroke="#68725F" stroke-width="8" stroke-linecap="round" opacity="0">
+            <path d="M210 250 C280 210 360 230 400 280"/><path d="M470 200 C540 180 600 230 590 300"/>
+            <path d="M230 380 C300 420 380 410 430 360"/><path d="M480 400 C540 440 620 410 630 340"/>
+            <path d="M330 150 C390 120 460 130 510 165"/><path d="M180 320 C240 300 300 310 340 340"/>
+          </g>
+          <circle id="s3dot" cx="472" cy="305" r="15" fill="#D5FA73" opacity="0"/>
+        </g>
+        <circle id="s3wipe" cx="666" cy="920" r="10" fill="#F3F0E6" opacity="0"/>
+      </svg>
+      <div class="stamp" data-stamp="17.62" style="position:absolute;left:0;right:0;top:1420px;text-align:center">
+        <div class="lab" style="font-size:22px;color:var(--olive);margin-bottom:12px">Mutluluktan önce</div>
+        <div class="h-anton" style="font-size:88px;color:var(--paper)">HAYATTA KALMAK</div>
+        <div style="width:300px;height:12px;background:var(--lime);margin:20px auto 0"></div>
+      </div>
+    </section>
+
+    <!-- ============ S4 · SAVANNA ============ -->
+    <section class="scene" id="s4">
+      <div class="h-anton stamp" data-stamp="19.95" style="position:absolute;left:88px;top:126px;font-size:76px">BİNLERCE YIL ÖNCE</div>
+      <div class="lab stamp" data-stamp="20.60" style="position:absolute;left:90px;top:224px;font-size:22px;color:var(--olive)">Atalarımız</div>
+      <svg viewBox="0 0 1080 1920">
+        <circle id="s4sun" cx="338" cy="1010" r="196" fill="#68725F"/>
+        <path d="M0 1290 C240 1240 420 1272 650 1258 C830 1247 960 1266 1080 1252 L1080 1920 L0 1920 Z" fill="#111410"/>
+        <g id="s4tree">
+          <path d="M742 1262 C750 1170 738 1100 706 1018 L730 1010 C762 1090 776 1166 772 1262 Z" fill="#111410"/>
+          <ellipse cx="716" cy="986" rx="212" ry="52" fill="#111410"/>
+          <ellipse cx="640" cy="962" rx="120" ry="38" fill="#111410"/>
+        </g>
+        <g id="s4bush">
+          <path d="M806 1284 C812 1196 876 1150 946 1162 C1020 1150 1076 1200 1080 1284 Z" fill="#111410"/>
+          <g id="s4eyes" class="tb">
+            <circle cx="922" cy="1218" r="13" fill="#D5FA73"/><circle cx="974" cy="1218" r="13" fill="#D5FA73"/>
+          </g>
+        </g>
+        <g id="s4bushEcho" opacity="0">
+          <path d="M806 1284 C812 1196 876 1150 946 1162 C1020 1150 1076 1200 1080 1284 Z" fill="none" stroke="#68725F" stroke-width="4" transform="translate(-16,-10)"/>
+          <path d="M806 1284 C812 1196 876 1150 946 1162 C1020 1150 1076 1200 1080 1284 Z" fill="none" stroke="#68725F" stroke-width="4" transform="translate(14,8)"/>
+        </g>
+        <g id="s4birds" fill="none" stroke="#68725F" stroke-width="6" stroke-linecap="round">
+          <path d="M742 512 Q758 496 774 512 Q790 496 806 512"/><path d="M852 448 Q864 436 876 448 Q888 436 900 448"/>
+        </g>
+        <g id="s4anc1">
+          <circle id="s4anc1head" cx="300" cy="1136" r="30" fill="#111410"/>
+          <path d="M272 1164 L328 1164 L342 1292 L258 1292 Z" fill="#111410"/>
+          <path d="M268 1220 L214 1276 M332 1220 L392 1262" stroke="#111410" stroke-width="17" stroke-linecap="round"/>
+          <path d="M282 1292 L266 1352 M318 1292 L336 1352" stroke="#111410" stroke-width="16" stroke-linecap="round"/>
+          <path d="M392 1262 L438 1132" stroke="#68725F" stroke-width="8" stroke-linecap="round"/>
+          <path d="M438 1132 L424 1166 L452 1164 Z" fill="#68725F"/>
+        </g>
+        <g id="s4anc2" opacity=".92">
+          <circle cx="452" cy="1188" r="24" fill="#111410"/>
+          <path d="M428 1210 L476 1210 L486 1292 L418 1292 Z" fill="#111410"/>
+          <path d="M440 1292 L430 1340 M464 1292 L476 1340" stroke="#111410" stroke-width="13" stroke-linecap="round"/>
+        </g>
+        <g fill="#68725F">
+          <circle cx="180" cy="1480" r="7"/><circle cx="700" cy="1620" r="7"/><circle cx="880" cy="1560" r="6"/><circle cx="420" cy="1700" r="6"/><circle cx="980" cy="1740" r="7"/>
+        </g>
+        <g id="s4attn" fill="none" stroke="#68725F" stroke-width="6" stroke-linecap="round">
+          <path id="s4attn1" d="M336 1130 L906 1206"/><path id="s4attn2" d="M338 1152 L958 1232"/>
+        </g>
+        <g stroke="#68725F" stroke-width="7" stroke-linecap="round">
+          <path d="M140 1420 L128 1368 M176 1424 L176 1370 M212 1420 L224 1368"/>
+          <path d="M560 1560 L548 1508 M596 1564 L596 1510 M632 1560 L644 1508"/>
+          <path d="M858 1470 L846 1418 M894 1474 L894 1420"/>
+        </g>
+      </svg>
+      <div class="h-anton stamp" data-stamp="22.70" style="position:absolute;left:0;right:0;top:1668px;text-align:center;font-size:62px;color:var(--paper)">TEHLİKEYİ FARK ETMEK</div>
+    </section>
+
+    <!-- ============ S5 · TERM / SCALE ============ -->
+    <section class="scene" id="s5">
+      <div class="lab stamp" data-stamp="32.95" style="position:absolute;left:88px;top:110px;font-size:23px;color:var(--olive)">Psikolojide buna</div>
+      <div class="h-anton stamp" data-stamp="33.20" style="position:absolute;left:88px;top:148px;font-size:124px">OLUMSUZLUK</div>
+      <div class="h-anton stamp" data-stamp="34.05" style="position:absolute;left:88px;top:282px;font-size:124px">YANLILIĞI</div>
+      <div id="s5rule" style="position:absolute;left:92px;top:438px;width:0;height:14px;background:var(--ink)"></div>
+      <svg viewBox="0 0 1080 1920">
+        <path d="M540 700 L540 1560" stroke="#111410" stroke-width="22"/>
+        <path d="M430 1608 L650 1608" stroke="#111410" stroke-width="22" stroke-linecap="round"/>
+        <circle cx="540" cy="700" r="26" fill="#111410"/>
+        <g id="s5beam">
+          <path d="M238 742 L842 742" stroke="#111410" stroke-width="20" stroke-linecap="round"/>
+        </g>
+        <g id="s5panL">
+          <path d="M238 742 L168 902 M238 742 L308 902" stroke="#111410" stroke-width="9"/>
+          <path d="M132 902 L344 902 L316 966 L160 966 Z" fill="#111410"/>
+          <circle cx="206" cy="892" r="20" fill="#F3F0E6"/><circle cx="252" cy="888" r="24" fill="#F3F0E6"/><circle cx="292" cy="894" r="19" fill="#F3F0E6"/>
+        </g>
+        <g id="s5panR">
+          <path d="M842 742 L772 902 M842 742 L912 902" stroke="#111410" stroke-width="9"/>
+          <path d="M736 902 L948 902 L920 966 L764 966 Z" fill="#111410"/>
+          <g id="s5weight" class="tb">
+            <circle cx="842" cy="838" r="72" fill="#111410"/>
+            <circle cx="842" cy="838" r="17" fill="#D5FA73"/>
+          </g>
+        </g>
+        <circle id="s5fall" cx="842" cy="838" r="72" fill="#111410" opacity="0"/>
+        <circle cx="842" cy="838" r="17" fill="#D5FA73" opacity="0" id="s5fallDot"/>
+      </svg>
+      <div class="lab stamp" data-stamp="37.20" style="position:absolute;left:0;right:0;top:1700px;text-align:center;font-size:24px;color:var(--olive)">Bu alışkanlık bugün de sürüyor</div>
+    </section>
+
+    <!-- ============ S6 · PHONE → REPLAY (PAN STRIP) ============ -->
+    <section class="scene" id="s6">
+      <div id="s6strip" style="position:absolute;left:0;top:0;width:2160px;height:1920px;will-change:transform">
+        <div style="position:absolute;left:0;top:0;width:1080px;height:1920px">
+          <div class="h-anton stamp" data-stamp="39.98" style="position:absolute;left:88px;top:126px;font-size:72px">CEVAPSIZ MESAJ</div>
+          <svg viewBox="0 0 1080 1920">
+            <g class="headSlot" data-head transform="translate(36,690) scale(.88)"></g>
+            <path d="M452 1302 C548 1272 606 1218 652 1152" fill="none" stroke="#111410" stroke-width="36" stroke-linecap="round"/>
+            <g id="s6phone">
+              <rect x="618" y="742" width="330" height="618" rx="38" fill="#111410"/>
+              <rect x="638" y="786" width="290" height="500" rx="14" fill="#F3F0E6"/>
+              <circle cx="783" cy="1326" r="17" fill="#F3F0E6"/>
+              <g id="s6msg">
+                <rect x="660" y="822" width="216" height="104" rx="26" fill="#68725F"/>
+                <circle class="s6td" cx="716" cy="874" r="13" fill="#F3F0E6"/><circle class="s6td" cx="768" cy="874" r="13" fill="#F3F0E6"/><circle class="s6td" cx="820" cy="874" r="13" fill="#F3F0E6"/>
+                <rect id="s6msgGrey" x="660" y="822" width="216" height="104" rx="26" fill="#111410" opacity="0"/>
+              </g>
+              <circle id="s6wait" cx="936" cy="768" r="16" fill="#D5FA73" stroke="#111410" stroke-width="5"/>
+            </g>
+          </svg>
+          <div class="lab" style="position:absolute;left:90px;bottom:120px;font-size:22px;color:var(--olive)">Cevap yok · zihin doldurur</div>
+        </div>
+        <div style="position:absolute;left:1080px;top:0;width:1080px;height:1920px">
+          <div class="h-anton stamp" data-stamp="44.30" style="position:absolute;left:88px;top:126px;font-size:72px">ESKİ HATA</div>
+          <div class="lab stamp" data-stamp="45.20" style="position:absolute;left:90px;top:222px;font-size:23px;color:var(--olive)">Defalarca</div>
+          <svg viewBox="0 0 1080 1920">
+            <g class="headSlot" data-head transform="translate(240,780) scale(.92)"></g>
+            <g transform="translate(0,54)"><g id="s6loop" class="tb">
+              <path d="M540 300 A205 205 0 1 1 332 505" fill="none" stroke="#111410" stroke-width="17" stroke-linecap="round"/>
+              <path d="M300 452 L336 540 L402 464 Z" fill="#111410"/>
+            </g>
+            <g id="s6bubble2">
+              <circle cx="472" cy="436" r="57" fill="#111410"/><circle cx="540" cy="392" r="76" fill="#111410"/><circle cx="608" cy="436" r="57" fill="#111410"/>
+              <rect x="415" y="430" width="250" height="58" fill="#111410"/>
+              <path d="M512 384 L548 424 L528 452 L566 500" fill="none" stroke="#F3F0E6" stroke-width="9" stroke-linejoin="round"/>
+            </g></g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ S7 · SHIELD ============ -->
+    <section class="scene" id="s7">
+      <div class="lab stamp" data-stamp="48.90" style="position:absolute;left:88px;top:150px;font-size:23px;color:var(--olive)">Olası tehlikelere karşı</div>
+      <div class="h-anton stamp" data-stamp="50.20" style="position:absolute;left:88px;top:188px;font-size:84px">KORUMA ÇABASI</div>
+      <svg viewBox="0 0 1080 1920">
+        <g id="s7shield">
+          <path id="s7arcInk" d="M196 934 A344 344 0 0 1 884 934" fill="none" stroke="#111410" stroke-width="30" stroke-linecap="round"/>
+          <path id="s7arcLime" d="M238 934 A302 302 0 0 1 842 934" fill="none" stroke="#D5FA73" stroke-width="11" stroke-linecap="round"/>
+        </g>
+        <g id="s7dots"></g>
+        <circle id="s7safedot" cx="540" cy="852" r="18" fill="#D5FA73" stroke="#111410" stroke-width="5"/>
+        <g class="headSlot" data-head transform="translate(220,986)"></g>
+      </svg>
+      <div class="lab stamp" data-stamp="51.95" style="position:absolute;left:0;right:0;bottom:118px;text-align:center;font-size:22px;color:var(--olive)">Zihin seni hazırlıyor</div>
+    </section>
+
+    <!-- ============ S8 · NOT REAL ============ -->
+    <section class="scene" id="s8">
+      <div class="lab stamp" data-stamp="53.30" style="position:absolute;left:88px;top:150px;font-size:23px;color:var(--olive)">Fakat unutma</div>
+      <svg viewBox="0 0 1080 1920">
+        <g id="s8cloudL">
+          <circle cx="396" cy="520" r="104" fill="#111410"/><circle cx="500" cy="462" r="128" fill="#111410"/><rect x="292" y="500" width="248" height="112" fill="#111410"/>
+          <circle cx="360" cy="606" r="62" fill="#111410"/><circle cx="470" cy="618" r="54" fill="#111410"/>
+        </g>
+        <g id="s8cloudR">
+          <circle cx="684" cy="520" r="104" fill="#111410"/><circle cx="580" cy="462" r="128" fill="#111410"/><rect x="540" y="500" width="248" height="112" fill="#111410"/>
+          <circle cx="610" cy="618" r="54" fill="#111410"/><circle cx="720" cy="606" r="62" fill="#111410"/>
+        </g>
+        <path id="s8crack" d="M540 372 L516 452 L552 500 L518 566 L546 640" fill="none" stroke="#F3F0E6" stroke-width="10" stroke-linejoin="round"/>
+        <g class="headSlot" data-head transform="translate(228,1052) scale(.96)"></g>
+        <g id="s8ball" opacity="0">
+          <circle cx="540" cy="620" r="42" fill="#F3F0E6" stroke="#111410" stroke-width="8"/>
+          <path d="M512 596 L546 620 L520 646 M556 592 L540 624 L572 640" fill="none" stroke="#111410" stroke-width="6"/>
+        </g>
+      </svg>
+      <div class="h-anton stamp" data-stamp="57.95" style="position:absolute;left:0;right:0;top:806px;text-align:center;font-size:104px">GERÇEK DEĞİL</div>
+      <div class="stamp" data-stamp="58.05" style="position:absolute;left:390px;top:936px;width:300px;height:13px;background:var(--lime)"></div>
+    </section>
+
+    <!-- ============ S9 · FINALE ============ -->
+    <section class="scene" id="s9">
+      <svg viewBox="0 0 1080 1920">
+        <circle id="s9sun" cx="888" cy="396" r="118" fill="#68725F" opacity="0"/>
+        <g id="s9storm">
+          <circle cx="150" cy="700" r="104" fill="#111410"/><circle cx="262" cy="644" r="132" fill="#111410"/>
+          <circle cx="380" cy="700" r="100" fill="#111410"/><rect x="46" y="690" width="434" height="104" fill="#111410"/>
+          <g id="s9rain" stroke="#68725F" stroke-width="8" stroke-linecap="round">
+            <path d="M120 830 L104 894"/><path d="M216 842 L200 906"/><path d="M312 830 L296 894"/><path d="M404 842 L388 906"/>
+          </g>
+        </g>
+        <g id="s9birds" fill="none" stroke="#111410" stroke-width="8" stroke-linecap="round" opacity="0">
+          <path class="bird" d="M0 0 Q18 -18 36 0 Q54 -18 72 0"/>
+          <path class="bird" d="M90 52 Q104 38 118 52 Q132 38 146 52"/>
+          <path class="bird" d="M-70 64 Q-58 50 -44 64 Q-30 50 -16 64"/>
+        </g>
+        <g class="headSlot" data-head transform="translate(228,1010)"></g>
+        <g id="s9sprout">
+          <path id="s9stem" d="M540 1768 C540 1708 534 1676 540 1632" fill="none" stroke="#68725F" stroke-width="11" stroke-linecap="round"/>
+          <ellipse id="s9leafL" cx="506" cy="1668" rx="34" ry="15" fill="#68725F" transform="rotate(-32 506 1668)"/>
+          <ellipse id="s9leafR" cx="576" cy="1652" rx="34" ry="15" fill="#68725F" transform="rotate(28 576 1652)"/>
+          <circle id="s9seed" cx="540" cy="1622" r="16" fill="#D5FA73" stroke="#111410" stroke-width="4"/>
+        </g>
+        <path d="M340 1796 L740 1796" stroke="#111410" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+      <div class="h-anton stamp" data-stamp="62.95" style="position:absolute;left:0;right:0;top:196px;text-align:center;font-size:86px">DÜŞÜNCE ≠ GERÇEK</div>
+      <div id="s9rule" style="position:absolute;left:390px;top:308px;width:0;height:12px;background:var(--lime)"></div>
+    </section>
+
+  </div><!-- /camera -->
+
+  <div id="grain"></div>
+  <div id="frame">
+    <div class="border"></div>
+    <div class="corner c-tl"></div><div class="corner c-tr"></div><div class="corner c-bl"></div><div class="corner c-br"></div>
+    <div id="frameTop"><span class="lab">Kâğıt Poster</span><span class="lab muted">Hareketli Afiş</span></div>
+    <div id="sceneNo">01 / 09</div>
+  </div>
+
+  <div id="ui">
+    <button id="playBtn">Oynat</button>
+    <span id="timeLab">0.00 / 63.87</span>
+    <input type="range" id="scrub" min="0" max="63.87" step="0.01" value="0">
+    <span>Anlatımla önizleme</span>
+    <audio id="narration" src="assets/narration.mp3" preload="auto"></audio>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* ================= head artwork (shared character) ================= */
+const HEAD_D = "M218 96 C330 40 452 92 486 216 C506 290 500 372 470 438 L462 548 C500 586 552 606 596 620 L596 700 L28 700 L28 652 C96 630 168 606 214 562 L208 492 C182 474 166 456 158 434 L126 424 C112 416 116 398 132 386 L96 356 C84 344 92 324 112 314 L156 292 C148 220 168 140 218 96 Z";
+const HEAD = `<path d="${HEAD_D}" fill="#68725F" opacity=".5" transform="translate(12,14)"/>
+<path d="${HEAD_D}" fill="#111410"/>
+<g class="eyeG"><circle cx="268" cy="300" r="27" fill="#F3F0E6"/><circle class="pupil" cx="262" cy="300" r="12" fill="#111410"/></g>
+<path d="M230 258 Q268 242 306 258" fill="none" stroke="#F3F0E6" stroke-width="9" stroke-linecap="round"/>`;
+document.querySelectorAll(".headSlot").forEach(g=>{ g.innerHTML = HEAD; });
+
+/* S2 orbiting good-thing marks on the sun ring */
+(function(){
+  const g=document.getElementById("s2marks"); const NS="http://www.w3.org/2000/svg";
+  const kinds=["flower","check","cup","leaf","star","check","flower","leaf","cup","check"];
+  kinds.forEach((k,i)=>{
+    const a=(i/kinds.length)*Math.PI*2 - Math.PI/2;
+    const x=540+Math.cos(a)*238, y=742+Math.sin(a)*238;
+    const el=document.createElementNS(NS,"g");
+    el.setAttribute("class","pop tb"); el.dataset.pop=(4.62+i*0.19).toFixed(2);
+    el.dataset.x=x.toFixed(1); el.dataset.y=y.toFixed(1);
+    let inner="";
+    if(k==="flower") inner=`<circle r="10" fill="#F3F0E6"/><circle cx="0" cy="-20" r="11" fill="#F3F0E6"/><circle cx="19" cy="-6" r="11" fill="#F3F0E6"/><circle cx="12" cy="16" r="11" fill="#F3F0E6"/><circle cx="-12" cy="16" r="11" fill="#F3F0E6"/><circle cx="-19" cy="-6" r="11" fill="#F3F0E6"/><circle r="6" fill="#111410"/>`;
+    else if(k==="check") inner=`<circle r="27" fill="#F3F0E6"/><path d="M-13 1 L-4 10 L14 -9" fill="none" stroke="#111410" stroke-width="7" stroke-linecap="round"/>`;
+    else if(k==="cup") inner=`<path d="M-20 -14 L20 -14 L15 20 L-15 20 Z" fill="#F3F0E6"/><path d="M20 -6 C34 -6 34 10 18 12" fill="none" stroke="#F3F0E6" stroke-width="6"/>`;
+    else if(k==="leaf") inner=`<path d="M0 -26 C22 -8 22 14 0 28 C-22 14 -22 -8 0 -26 Z" fill="#F3F0E6"/><path d="M0 -18 L0 22" stroke="#68725F" stroke-width="5"/>`;
+    else inner=`<path d="M0 -27 L8 -9 L27 -8 L12 4 L17 23 L0 12 L-17 23 L-12 4 L-27 -8 L-8 -9 Z" fill="#F3F0E6"/>`;
+    el.innerHTML=`<circle r="37" fill="#68725F" stroke="#111410" stroke-width="4"/><g transform="scale(.82)">${inner}</g>`; g.appendChild(el);
+  });
+})();
+/* S7 danger dots */
+const S7DOTS=[{x:270,t:48.95},{x:410,t:49.35},{x:540,t:49.75},{x:672,t:50.15},{x:792,t:50.55},{x:352,t:50.95},{x:618,t:51.30},{x:472,t:51.60}];
+(function(){
+  const g=document.getElementById("s7dots"); const NS="http://www.w3.org/2000/svg";
+  S7DOTS.forEach((d,i)=>{
+    const c=document.createElementNS(NS,"circle");
+    c.setAttribute("r", String(15+(i%3)*5)); c.setAttribute("fill","#111410");
+    c.setAttribute("class","s7dot"); c.dataset.i=i; c.setAttribute("opacity","0");
+    g.appendChild(c);
+  });
+})();
+
+/* ================= helpers ================= */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const clamp01=v=>Math.max(0,Math.min(1,v));
+const seg=(t,a,b)=>clamp01((t-a)/(b-a));
+const lerp=(a,b,p)=>a+(b-a)*p;
+const eo=p=>1-Math.pow(1-p,3), ei=p=>p*p*p, eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+const eob=p=>{const c=1.28; return 1+ (c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2);}; /* easeOutBack-ish settle */
+function tr(el,x=0,y=0,s=1,r=0,sx=null,sy=null){
+  el.style.transformBox="fill-box"; el.style.transformOrigin="center";
+  el.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${sx===null?s:sx},${sy===null?s:sy})`;
+}
+const SCENES=[["s1",0,4.08],["s2",4.08,11.12],["s3",11.12,19.72],["s4",19.72,32.30],["s5",32.30,39.50],["s6",39.50,46.78],["s7",46.78,52.76],["s8",52.76,58.82],["s9",58.82,63.87]];
+function sceneIdx(t){ for(let i=0;i<SCENES.length;i++) if(t<SCENES[i][2]) return i; return 8; }
+
+function camFor(t){
+  /* returns {x,y,s}: translate(x,y) scale(s); push-ins are centred on (540,960) unless noted */
+  const C=s=>({x:540-540*s, y:960-960*s, s});
+  if(t<4.08) return C(lerp(1.0,1.055,eio(seg(t,0,4.08))));
+  if(t<10.50) return C(lerp(1.02,1.075,eio(seg(t,4.08,10.50))));
+  if(t<11.12){ const p=eio(seg(t,10.50,11.12)), s=lerp(1.075,3.35,p);
+    return {x:540-s*540, y:960-s*1198, s}; }                       /* special: dive into the bad-word bubble */
+  if(t<12.60) return C(lerp(1.30,1.0,eo(seg(t,11.12,12.60))));    /* pull back, brain revealed */
+  if(t<19.18) return C(lerp(1.0,1.06,eio(seg(t,12.60,19.18))));
+  if(t<19.72) return C(lerp(1.06,1.14,eio(seg(t,19.18,19.72))));
+  if(t<32.30) return C(lerp(1.05,1.0,eio(seg(t,19.72,32.30))));
+  if(t<38.88) return C(1);
+  if(t<39.50){ const c=C(1); c.y+=lerp(0,64,ei(seg(t,38.88,39.50))); return c; }  /* follow the falling weight */
+  if(t<46.78) return C(1.03);
+  if(t<52.76) return C(lerp(1.0,1.07,eio(seg(t,46.78,52.76))));
+  if(t<58.82) return C(lerp(1.045,1.0,eio(seg(t,52.76,58.82))));
+  return C(lerp(1.06,1.0,eio(seg(t,58.82,63.87))));
+}
+
+/* ================= main seek ================= */
+window.seek=function(t){
+  t=Math.max(0,Math.min(63.87,t));
+  const idx=sceneIdx(t);
+  /* scene visibility (hard cuts; specials are covered by in-scene shapes) */
+  SCENES.forEach(([id,a,b],i)=>{ document.getElementById(id).style.opacity=(t>=a&&t<b)||(i===8&&t>=a)?1:0; });
+  $("#sceneNo").textContent=String(idx+1).padStart(2,"0")+" / 09";
+  $("#frame").classList.toggle("onDark", idx===2);
+  /* camera */
+  const c=camFor(t);
+  $("#camera").style.transform=`translate(${c.x}px,${c.y}px) scale(${c.s})`;
+  /* generic stamps + pops */
+  $$(".stamp").forEach(el=>{ const p=eo(seg(t,parseFloat(el.dataset.stamp),parseFloat(el.dataset.stamp)+0.22));
+    el.style.opacity=p; el.style.transform=`translateY(${(1-p)*-14}px) scale(${1.06-0.06*p}) rotate(${-1.2*(1-p)}deg)`; });
+  $$(".pop").forEach(el=>{ const p=eob(seg(t,parseFloat(el.dataset.pop),parseFloat(el.dataset.pop)+0.28));
+    el.style.opacity=clamp01(p); const s=0.4+0.6*Math.max(0,p);
+    el.style.transform=`translate(${el.dataset.x||0}px,${el.dataset.y||0}px) scale(${s})`; });
+
+  /* ---- S1 ---- */
+  if(idx===0){
+    const pulse=1+0.16*Math.sin(t*4.2)*seg(t,2.72,3.1);
+    tr($("#s1dot"),0,0,pulse);
+    const open=eo(seg(t,2.72,3.12));
+    $("#s1 .eyeG").style.transform=`scaleY(${0.08+0.92*open})`;
+    $("#s1 .eyeG").style.transformBox="fill-box"; $("#s1 .eyeG").style.transformOrigin="center";
+    tr($("#s1cloud"),36,26-6*Math.sin(t*0.9),1);
+    const pup=$("#s1 .pupil"); pup.setAttribute("cx", 262+8*seg(t,3.1,3.6)); pup.setAttribute("cy", 300-7*seg(t,3.1,3.6));
+  }
+  /* ---- S2 ---- */
+  if(idx===1){
+    const dim=1-0.72*seg(t,7.54,8.60);
+    $("#s2sun").style.opacity=dim;
+    const drop=seg(t,6.96,7.54), dy=lerp(-560,0,eo(drop));
+    const grow=1+0.16*seg(t,9.88,10.66);
+    const bub=$("#s2bubble");
+    bub.style.opacity=seg(t,6.88,7.02);
+    bub.style.transformBox="fill-box"; bub.style.transformOrigin="center";
+    bub.style.transform=`translate(0px,${dy}px) scale(${grow},${grow*(1-0.12*Math.sin(Math.min(1,Math.max(0,(t-7.54)/0.30))*Math.PI))})`;
+    const spin=1080*(1-Math.pow(1-seg(t,8.92,10.66),4));
+    $("#s2min").style.transform=`rotate(${spin}deg)`; $("#s2min").style.transformBox="fill-box"; $("#s2min").style.transformOrigin="bottom center";
+    $("#s2hour").style.transform=`rotate(${spin/12}deg)`; $("#s2hour").style.transformBox="fill-box"; $("#s2hour").style.transformOrigin="left center";
+    const cs=0.6+0.4*eo(seg(t,8.60,9.10)); tr($("#s2clock"),0,0,cs);
+  }
+  /* ---- S3 ---- */
+  if(idx===2){
+    const out=$("#s3outline"), L=2600;
+    out.style.strokeDasharray=L; out.style.strokeDashoffset=L*(1-eo(seg(t,11.25,12.85)));
+    $("#s3gyri").style.opacity=seg(t,12.85,13.90);
+    const dot=$("#s3dot"); dot.style.opacity=seg(t,13.56,13.90);
+    tr(dot,0,0,1+0.18*Math.sin(t*3.6));
+    const beam=$("#s3beam");
+    beam.style.opacity=seg(t,15.90,16.40)*(1-seg(t,19.05,19.40));
+    beam.style.transform=`rotate(${Math.sin((t-15.92)*1.55)*17}deg)`;
+    beam.style.transformBox="fill-box"; beam.style.transformOrigin="bottom center";
+    const wipe=$("#s3wipe");
+    const wp=seg(t,19.30,19.72);
+    wipe.style.opacity=wp>0?1:0;
+    wipe.setAttribute("r", String(10+1500*eio(wp)));
+  }
+  /* ---- S4 ---- */
+  if(idx===3){
+    $("#s4sun").setAttribute("cy", String(1010-58*eo(seg(t,19.72,21.0))));
+    const eo2=eo(seg(t,21.72,22.05));
+    $("#s4eyes").style.transform=`scaleY(${0.1+0.9*eo2})`;
+    $("#s4anc1head").setAttribute("cx", 300+11*seg(t,22.40,22.90));
+    $("#s4anc1head").setAttribute("cy", 1136-3*seg(t,22.40,22.90));
+    $("#s4bushEcho").style.opacity=0.55*seg(t,25.84,26.60)*(1-seg(t,30.8,31.6)*0.4);
+    ["s4attn1","s4attn2"].forEach((id,i)=>{
+      const p=$("#"+id); const len=760;
+      p.style.strokeDasharray=len; p.style.strokeDashoffset=len*(1-eo(seg(t,28.52+i*0.25,29.60+i*0.25)));
+    });
+  }
+  /* ---- S5 ---- */
+  if(idx===4){
+    $("#s5rule").style.width=(560*eo(seg(t,34.30,34.90)))+"px";
+    const tilt=11*eio(seg(t,34.48,35.30)) + 1.1*Math.sin(t*1.3)*seg(t,35.3,37.0)*(1-seg(t,37.0,37.8));
+    const rad=tilt*Math.PI/180, px=540, py=742;
+    $("#s5beam").style.transform=`rotate(${tilt}deg)`; $("#s5beam").style.transformBox="fill-box"; $("#s5beam").style.transformOrigin="center";
+    const endY=(ex)=> py + (ex-px)*Math.tan(rad)*0 + Math.sin(rad)*(ex-px)*1.0;
+    /* pans hang from beam ends: vertical drop grows/shrinks with tilt */
+    const lY=Math.sin(rad)*(238-540), rY=Math.sin(rad)*(842-540);
+    tr($("#s5panL"),0,lY*1.0,1); tr($("#s5panR"),0,rY*1.0,1);
+    const grow=1+0.22*seg(t,37.74,38.30); tr($("#s5weight"),0,0,grow);
+    const fall=seg(t,38.56,39.38);
+    const showFall=fall>0&&fall<1;
+    $("#s5weight").style.opacity=fall>0?0:1;
+    const fy=lerp(0,760,ei(fall));
+    const fb=$("#s5fall"), fd=$("#s5fallDot");
+    fb.style.opacity=showFall?1:0; fd.style.opacity=showFall?1:0;
+    fb.setAttribute("cy", 838+rY+fy); fd.setAttribute("cy", 838+rY+fy);
+  }
+  /* ---- S6 ---- */
+  if(idx===5){
+    const pan=-1080*eio(seg(t,43.55,44.35));
+    $("#s6strip").style.transform=`translateX(${pan}px)`;
+    const vib=(seg(t,39.92,40.05)-seg(t,40.55,40.80));
+    tr($("#s6phone"), Math.sin(t*72)*4.5*vib, Math.sin(t*59)*3*vib, 1);
+    $$(".s6td").forEach((d,i)=>{ const typing=seg(t,40.35,40.55)*(1-seg(t,41.40,41.60));
+      d.style.opacity=0.25+0.75*typing*(0.35+0.65*Math.max(0,Math.sin(t*6.5-i*1.1))); });
+    $("#s6msgGrey").style.opacity=0.45*seg(t,41.46,41.80);
+    tr($("#s6wait"),0,0,(0.7+0.5*seg(t,41.92,42.30))*(1+0.22*Math.sin(t*5.2)*seg(t,41.92,43.40)));
+    $("#s6wait").style.opacity=seg(t,41.85,42.10);
+    $("#s6loop").style.transform=`rotate(${720*seg(t,44.24,46.52)}deg)`;
+    const bp=1+0.05*Math.sin(t*2.2); tr($("#s6bubble2"),0,0,bp);
+    const pup=$("#s6 .pupil");
+  }
+  /* ---- S7 ---- */
+  if(idx===6){
+    const arc=$("#s7arcInk"), arcL=$("#s7arcLime"), L=1100;
+    [arc,arcL].forEach(a=>{ a.style.strokeDasharray=L; });
+    arc.style.strokeDashoffset=L*(1-eo(seg(t,47.20,48.30)));
+    arcL.style.strokeDashoffset=L*(1-eo(seg(t,47.45,48.55)));
+    tr($("#s7safedot"),0,0,0.4+0.6*eo(seg(t,48.30,48.80)));
+    $("#s7safedot").style.opacity=seg(t,48.30,48.70);
+    $$(".s7dot").forEach(c=>{
+      const d=S7DOTS[+c.dataset.i];
+      const sx=d.x, sy=210+((+c.dataset.i)%3)*36;
+      /* contact point on dome (cx540,cy934,r~344 outer) */
+      const ang=Math.atan2(sy-934, sx-540);
+      const kx=540+Math.cos(ang)*352, ky=934+Math.sin(ang)*352;
+      const tIn=seg(t,d.t,d.t+0.42), tHit=d.t+0.42, tOut=seg(t,tHit,tHit+0.40);
+      let x,y,o=0;
+      if(t<tHit){ const p=ei(tIn); x=lerp(sx,kx,p); y=lerp(sy,ky,p); o=seg(t,d.t,d.t+0.08); }
+      else { const p=eo(tOut); x=lerp(kx,kx+Math.cos(ang)*190,p); y=lerp(ky,ky+Math.sin(ang)*150-60,p); o=1-p; }
+      c.setAttribute("cx",x); c.setAttribute("cy",y); c.setAttribute("opacity",o.toFixed(3));
+    });
+  }
+  /* ---- S8 ---- */
+  if(idx===7){
+    const loom=1+0.07*eio(seg(t,53.30,55.30));
+    const split=eio(seg(t,57.16,58.25));
+    tr($("#s8cloudL"),-178*split,-48*split,loom,-3.5*split);
+    tr($("#s8cloudR"), 178*split,-48*split,loom, 3.5*split);
+    const crack=$("#s8crack"), L=340;
+    crack.style.strokeDasharray=L; crack.style.strokeDashoffset=L*(1-eo(seg(t,56.55,57.16)));
+    crack.style.opacity=1-split;
+    const ball=$("#s8ball");
+    ball.style.opacity=seg(t,57.66,57.80);
+    let by,bx;
+    if(t<58.14){ const p=ei(seg(t,57.66,58.14)); by=lerp(0,992,p); bx=238*p; }
+    else if(t<58.46){ by=992-70*Math.sin(seg(t,58.14,58.46)*Math.PI); bx=238+12*seg(t,58.14,58.46); }
+    else { by=992; bx=250; }
+    tr(ball, bx, by, 1);
+    const pup=$("#s8 .pupil");
+    pup.setAttribute("cy", 300+ (t>57.66? 9*seg(t,57.66,58.20): -8*(1-seg(t,55.3,56.0)) ));
+    pup.setAttribute("cx", 262+7*seg(t,57.66,58.20));
+  }
+  /* ---- S9 ---- */
+  if(idx===8){
+    const storm=$("#s9storm");
+    const approach=eio(seg(t,59.30,61.60));
+    const unravel=seg(t,61.60,62.45);
+    tr(storm, lerp(-300,36,approach), 0, 1-0.25*unravel);
+    storm.style.opacity=1-unravel;
+    $("#s9rain").style.transform=`translateY(${((t*300)%96)}px)`;
+    $("#s9rain").style.opacity=0.9*(1-unravel);
+    const sun=$("#s9sun"); sun.style.opacity=seg(t,61.60,62.40); sun.setAttribute("cy", 396-34*eo(seg(t,61.60,62.60)));
+    const birds=$("#s9birds");
+    const bf=eio(seg(t,62.00,63.45));
+    birds.style.opacity=seg(t,62.00,62.30)*(1-seg(t,63.30,63.80));
+    birds.style.transform=`translate(${lerp(330,1010,bf)}px,${lerp(640,150,bf)-Math.sin(bf*Math.PI)*90}px) rotate(${-6+Math.sin(t*9)*3}deg) scale(1.15)`;
+    const stem=$("#s9stem"), L=170;
+    stem.style.strokeDasharray=L; stem.style.strokeDashoffset=L*(1-eo(seg(t,62.30,63.10)));
+    const lg=eob(seg(t,62.85,63.25));
+    $("#s9leafL").style.transform=`rotate(-32deg) scale(${Math.max(0.01,lg)})`; $("#s9leafL").style.transformBox="fill-box";
+    $("#s9leafR").style.transform=`rotate(28deg) scale(${Math.max(0.01,lg)})`; $("#s9leafR").style.transformBox="fill-box";
+    const seed=$("#s9seed");
+    const sp=eio(seg(t,62.15,62.80));
+    /* seed travels from head (near eye 496,1310 abs) down to sprout tip (540,1622) */
+    const sx=lerp(496,540,sp), sy=lerp(1302,1622,sp)-Math.sin(sp*Math.PI)*120;
+    seed.setAttribute("cx",sx); seed.setAttribute("cy",sy);
+    seed.style.opacity=seg(t,62.15,62.35);
+    $("#s9rule").style.width=(300*eo(seg(t,63.05,63.45)))+"px";
+  }
+  $("#timeLab") && ($("#timeLab").textContent=t.toFixed(2)+" / 63.87");
+  const sc=$("#scrub"); if(sc && document.activeElement!==sc) sc.value=t;
+};
+window.__ready=true;
+window.seek(0);
+
+/* ================= preview playback ================= */
+const audio=$("#narration"), btn=$("#playBtn"), scrub=$("#scrub");
+let raf=null;
+function loop(){ if(!audio.paused && !audio.ended){ window.seek(audio.currentTime); raf=requestAnimationFrame(loop);} }
+btn.addEventListener("click",()=>{ if(audio.paused){ audio.play(); btn.textContent="Duraklat"; loop(); } else { audio.pause(); btn.textContent="Oynat"; } });
+audio.addEventListener("ended",()=>{ btn.textContent="Oynat"; });
+scrub.addEventListener("input",()=>{ const v=parseFloat(scrub.value); if(!audio.paused) audio.currentTime=v; window.seek(v); });
+if(new URLSearchParams(location.search).has("capture")) document.body.classList.add("capture");
+/* preview only: fit the 1080x1920 stage into the browser window (capture renders untouched) */
+function fitStage(){
+  if(document.body.classList.contains("capture")) return;
+  const s=Math.min(innerWidth/1080, innerHeight/1920);
+  const st=document.getElementById("stage");
+  st.style.position="absolute"; st.style.left="50%"; st.style.top="0";
+  st.style.transform=`translateX(-50%) scale(${s})`; st.style.transformOrigin="top center";
+}
+addEventListener("resize",fitStage); fitStage();
+</script>
+</body>
+</html>

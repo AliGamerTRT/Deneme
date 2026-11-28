@@ -1,0 +1,7 @@
+node_modules/
+work/
+frames/
+tools/ffmpeg-bin
+__pycache__/
+*.tgz
+tools/ffmpeg

@@ -1,0 +1,4 @@
+whoosh_deep.mp3|https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3
+clock_ticking.mp3|https://cdn.freesound.org/previews/130/130388_2037384-hq.mp3
+phone_vibration.mp3|https://cdn.freesound.org/previews/515/515295_9159316-hq.mp3
+paper_flip.mp3|https://cdn.freesound.org/previews/82/82378_605154-hq.mp3

@@ -1,0 +1,894 @@
+{
+ "source_audio": "ElevenLabs_2026-11-28T00_08_49_Jason - Energetic, Joyful and Friendly_eleven_v4.mp3",
+ "duration_sec": 63.869,
+ "language": "tr",
+ "model": "OpenAI Whisper small (CTranslate2 int8, faster-whisper), word_timestamps=True, language=tr",
+ "text": "Neden kötü şeyleri daha çok düşünürüz? Hiç fark ettin mi? Gün içinde onlarca güzel şey yaşarsın. Ama biri sana kötü bir şey söylediğinde saatlerce onu düşünürsün. Peki neden? Aslında bunun nedeni beynimizin çalışma şekliyle ilgili. Beynimiz mutluluktan önce hayatta kalmaya odaklanır. Binlerce yıl önce atalarımız için tehlikeleri fark etmek hayati önem taşıyordu. Bu yüzden beyin kötü deneyimleri daha güçlü hatırlamaya ve olumsuz ihtimallere daha fazla dikkat etmeye evrimleşti. Psikolojide buna olumsuzluk yanlılığı deniyor. Ama ilginç olan şu, bu alışkanlık bugün de devam ediyor. Birisi mesajına cevap vermediğinde hemen kötü ihtimalleri düşünmen, geçmişte yaptığın bir hatayı defalarca hatırlaman, bunların hepsi zihninin seni olası tehlikelere karşı hazırlama çabasının bir parçası olabilir. Fakat unutmaman gereken bir şey var. Aklına gelen her kötü düşünce gerçek değildir. Bazen beynin seni korumaya çalışırken henüz yaşanmamış sorunları bile sana yaşatır.",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.18,
+   "text": " Neden kötü şeyleri daha çok düşünürüz?"
+  },
+  {
+   "start": 2.72,
+   "end": 3.62,
+   "text": " Hiç fark ettin mi?"
+  },
+  {
+   "start": 4.08,
+   "end": 6.66,
+   "text": " Gün içinde onlarca güzel şey yaşarsın."
+  },
+  {
+   "start": 6.74,
+   "end": 10.66,
+   "text": " Ama biri sana kötü bir şey söylediğinde saatlerce onu düşünürsün."
+  },
+  {
+   "start": 11.12,
+   "end": 11.54,
+   "text": " Peki neden?"
+  },
+  {
+   "start": 12.26,
+   "end": 15.36,
+   "text": " Aslında bunun nedeni beynimizin çalışma şekliyle ilgili."
+  },
+  {
+   "start": 15.92,
+   "end": 19.18,
+   "text": " Beynimiz mutluluktan önce hayatta kalmaya odaklanır."
+  },
+  {
+   "start": 19.72,
+   "end": 24.48,
+   "text": " Binlerce yıl önce atalarımız için tehlikeleri fark etmek hayatı önem taşıyordu."
+  },
+  {
+   "start": 24.48,
+   "end": 31.74,
+   "text": " Bu yüzden beyin kötü deneyimleri daha güçlü hatırlamaya ve olumsuz ihtimallere daha fazla dikkat etmeye evrimleşti."
+  },
+  {
+   "start": 32.3,
+   "end": 34.8,
+   "text": " Psikolojide buna olumsuzluk yanlılığı deniyor."
+  },
+  {
+   "start": 35.36,
+   "end": 38.88,
+   "text": " Ama ilginç olan şu, bu alışkanlık bugün de devam ediyor."
+  },
+  {
+   "start": 39.5,
+   "end": 43.4,
+   "text": " Birisi mesajına cevap vermediğinde hemen kötü ihtimalleri düşünmen,"
+  },
+  {
+   "start": 43.8,
+   "end": 46.52,
+   "text": " geçmişte yaptığın bir hatayı defalarca hatırlaman,"
+  },
+  {
+   "start": 46.78,
+   "end": 52.2,
+   "text": " bunların hepsi zihninin seni olası tehlikelere karşı hazırlama çabasının bir parçası olabilir."
+  },
+  {
+   "start": 52.76,
+   "end": 54.84,
+   "text": " Fakat unutmaman gereken bir şey var."
+  },
+  {
+   "start": 55.3,
+   "end": 58.34,
+   "text": " Aklına gelen her kötü düşünce gerçek değildir."
+  },
+  {
+   "start": 58.82,
+   "end": 63.62,
+   "text": " Bazen beynin seni korumaya çalışırken henüz yaşanmamış sorunları bile sana yaşatır."
+  }
+ ],
+ "words": [
+  {
+   "word": "Neden",
+   "start": 0.0,
+   "end": 0.24,
+   "prob": 0.727
+  },
+  {
+   "word": "kötü",
+   "start": 0.24,
+   "end": 0.6,
+   "prob": 0.981
+  },
+  {
+   "word": "şeyleri",
+   "start": 0.6,
+   "end": 1.08,
+   "prob": 0.989
+  },
+  {
+   "word": "daha",
+   "start": 1.08,
+   "end": 1.28,
+   "prob": 0.998
+  },
+  {
+   "word": "çok",
+   "start": 1.28,
+   "end": 1.54,
+   "prob": 0.996
+  },
+  {
+   "word": "düşünürüz?",
+   "start": 1.54,
+   "end": 2.18,
+   "prob": 0.987
+  },
+  {
+   "word": "Hiç",
+   "start": 2.72,
+   "end": 2.9,
+   "prob": 0.99
+  },
+  {
+   "word": "fark",
+   "start": 2.9,
+   "end": 3.1,
+   "prob": 0.997
+  },
+  {
+   "word": "ettin",
+   "start": 3.1,
+   "end": 3.46,
+   "prob": 0.947
+  },
+  {
+   "word": "mi?",
+   "start": 3.46,
+   "end": 3.62,
+   "prob": 0.993
+  },
+  {
+   "word": "Gün",
+   "start": 4.08,
+   "end": 4.22,
+   "prob": 0.901
+  },
+  {
+   "word": "içinde",
+   "start": 4.22,
+   "end": 4.54,
+   "prob": 0.971
+  },
+  {
+   "word": "onlarca",
+   "start": 4.54,
+   "end": 5.34,
+   "prob": 0.838
+  },
+  {
+   "word": "güzel",
+   "start": 5.34,
+   "end": 5.54,
+   "prob": 0.999
+  },
+  {
+   "word": "şey",
+   "start": 5.54,
+   "end": 5.82,
+   "prob": 0.973
+  },
+  {
+   "word": "yaşarsın.",
+   "start": 5.82,
+   "end": 6.66,
+   "prob": 0.996
+  },
+  {
+   "word": "Ama",
+   "start": 6.74,
+   "end": 6.96,
+   "prob": 0.978
+  },
+  {
+   "word": "biri",
+   "start": 6.96,
+   "end": 7.3,
+   "prob": 0.94
+  },
+  {
+   "word": "sana",
+   "start": 7.3,
+   "end": 7.54,
+   "prob": 0.996
+  },
+  {
+   "word": "kötü",
+   "start": 7.54,
+   "end": 7.8,
+   "prob": 0.99
+  },
+  {
+   "word": "bir",
+   "start": 7.8,
+   "end": 7.98,
+   "prob": 0.994
+  },
+  {
+   "word": "şey",
+   "start": 7.98,
+   "end": 8.14,
+   "prob": 0.809
+  },
+  {
+   "word": "söylediğinde",
+   "start": 8.14,
+   "end": 8.92,
+   "prob": 0.991
+  },
+  {
+   "word": "saatlerce",
+   "start": 8.92,
+   "end": 9.88,
+   "prob": 0.939
+  },
+  {
+   "word": "onu",
+   "start": 9.88,
+   "end": 10.04,
+   "prob": 0.99
+  },
+  {
+   "word": "düşünürsün.",
+   "start": 10.04,
+   "end": 10.66,
+   "prob": 0.989
+  },
+  {
+   "word": "Peki",
+   "start": 11.12,
+   "end": 11.3,
+   "prob": 0.986
+  },
+  {
+   "word": "neden?",
+   "start": 11.3,
+   "end": 11.54,
+   "prob": 0.85
+  },
+  {
+   "word": "Aslında",
+   "start": 12.26,
+   "end": 12.66,
+   "prob": 0.985
+  },
+  {
+   "word": "bunun",
+   "start": 12.66,
+   "end": 12.96,
+   "prob": 0.981
+  },
+  {
+   "word": "nedeni",
+   "start": 12.96,
+   "end": 13.56,
+   "prob": 0.995
+  },
+  {
+   "word": "beynimizin",
+   "start": 13.56,
+   "end": 14.22,
+   "prob": 0.911
+  },
+  {
+   "word": "çalışma",
+   "start": 14.22,
+   "end": 14.66,
+   "prob": 0.987
+  },
+  {
+   "word": "şekliyle",
+   "start": 14.66,
+   "end": 15.14,
+   "prob": 0.96
+  },
+  {
+   "word": "ilgili.",
+   "start": 15.14,
+   "end": 15.36,
+   "prob": 1.0
+  },
+  {
+   "word": "Beynimiz",
+   "start": 15.92,
+   "end": 16.54,
+   "prob": 0.804
+  },
+  {
+   "word": "mutluluktan",
+   "start": 16.54,
+   "end": 17.32,
+   "prob": 0.992
+  },
+  {
+   "word": "önce",
+   "start": 17.32,
+   "end": 17.58,
+   "prob": 0.998
+  },
+  {
+   "word": "hayatta",
+   "start": 17.58,
+   "end": 18.16,
+   "prob": 0.989
+  },
+  {
+   "word": "kalmaya",
+   "start": 18.16,
+   "end": 18.56,
+   "prob": 0.998
+  },
+  {
+   "word": "odaklanır.",
+   "start": 18.56,
+   "end": 19.18,
+   "prob": 0.882
+  },
+  {
+   "word": "Binlerce",
+   "start": 19.72,
+   "end": 20.24,
+   "prob": 0.983
+  },
+  {
+   "word": "yıl",
+   "start": 20.24,
+   "end": 20.4,
+   "prob": 0.997
+  },
+  {
+   "word": "önce",
+   "start": 20.4,
+   "end": 20.72,
+   "prob": 0.998
+  },
+  {
+   "word": "atalarımız",
+   "start": 20.72,
+   "end": 21.44,
+   "prob": 0.945
+  },
+  {
+   "word": "için",
+   "start": 21.44,
+   "end": 21.72,
+   "prob": 1.0
+  },
+  {
+   "word": "tehlikeleri",
+   "start": 21.72,
+   "end": 22.4,
+   "prob": 0.971
+  },
+  {
+   "word": "fark",
+   "start": 22.4,
+   "end": 22.56,
+   "prob": 0.995
+  },
+  {
+   "word": "etmek",
+   "start": 22.56,
+   "end": 22.94,
+   "prob": 0.977
+  },
+  {
+   "word": "hayatı",
+   "start": 22.94,
+   "end": 23.64,
+   "prob": 0.407
+  },
+  {
+   "word": "önem",
+   "start": 23.64,
+   "end": 23.84,
+   "prob": 0.636
+  },
+  {
+   "word": "taşıyordu.",
+   "start": 23.84,
+   "end": 24.48,
+   "prob": 0.993
+  },
+  {
+   "word": "Bu",
+   "start": 24.48,
+   "end": 25.16,
+   "prob": 0.36
+  },
+  {
+   "word": "yüzden",
+   "start": 25.16,
+   "end": 25.4,
+   "prob": 0.993
+  },
+  {
+   "word": "beyin",
+   "start": 25.4,
+   "end": 25.84,
+   "prob": 0.966
+  },
+  {
+   "word": "kötü",
+   "start": 25.84,
+   "end": 26.28,
+   "prob": 0.836
+  },
+  {
+   "word": "deneyimleri",
+   "start": 26.28,
+   "end": 26.9,
+   "prob": 0.983
+  },
+  {
+   "word": "daha",
+   "start": 26.9,
+   "end": 27.14,
+   "prob": 0.993
+  },
+  {
+   "word": "güçlü",
+   "start": 27.14,
+   "end": 27.5,
+   "prob": 0.997
+  },
+  {
+   "word": "hatırlamaya",
+   "start": 27.5,
+   "end": 28.1,
+   "prob": 0.993
+  },
+  {
+   "word": "ve",
+   "start": 28.1,
+   "end": 28.52,
+   "prob": 0.978
+  },
+  {
+   "word": "olumsuz",
+   "start": 28.52,
+   "end": 29.08,
+   "prob": 0.991
+  },
+  {
+   "word": "ihtimallere",
+   "start": 29.08,
+   "end": 29.66,
+   "prob": 0.962
+  },
+  {
+   "word": "daha",
+   "start": 29.66,
+   "end": 30.0,
+   "prob": 0.985
+  },
+  {
+   "word": "fazla",
+   "start": 30.0,
+   "end": 30.3,
+   "prob": 0.998
+  },
+  {
+   "word": "dikkat",
+   "start": 30.3,
+   "end": 30.66,
+   "prob": 0.998
+  },
+  {
+   "word": "etmeye",
+   "start": 30.66,
+   "end": 31.02,
+   "prob": 0.989
+  },
+  {
+   "word": "evrimleşti.",
+   "start": 31.02,
+   "end": 31.74,
+   "prob": 0.961
+  },
+  {
+   "word": "Psikolojide",
+   "start": 32.3,
+   "end": 32.86,
+   "prob": 0.927
+  },
+  {
+   "word": "buna",
+   "start": 32.86,
+   "end": 33.14,
+   "prob": 0.992
+  },
+  {
+   "word": "olumsuzluk",
+   "start": 33.14,
+   "end": 34.0,
+   "prob": 0.96
+  },
+  {
+   "word": "yanlılığı",
+   "start": 34.0,
+   "end": 34.48,
+   "prob": 0.935
+  },
+  {
+   "word": "deniyor.",
+   "start": 34.48,
+   "end": 34.8,
+   "prob": 0.995
+  },
+  {
+   "word": "Ama",
+   "start": 35.36,
+   "end": 35.56,
+   "prob": 0.967
+  },
+  {
+   "word": "ilginç",
+   "start": 35.56,
+   "end": 36.06,
+   "prob": 0.997
+  },
+  {
+   "word": "olan",
+   "start": 36.06,
+   "end": 36.24,
+   "prob": 0.998
+  },
+  {
+   "word": "şu,",
+   "start": 36.24,
+   "end": 36.5,
+   "prob": 0.989
+  },
+  {
+   "word": "bu",
+   "start": 37.02,
+   "end": 37.12,
+   "prob": 0.895
+  },
+  {
+   "word": "alışkanlık",
+   "start": 37.12,
+   "end": 37.74,
+   "prob": 0.993
+  },
+  {
+   "word": "bugün",
+   "start": 37.74,
+   "end": 38.12,
+   "prob": 0.674
+  },
+  {
+   "word": "de",
+   "start": 38.12,
+   "end": 38.32,
+   "prob": 0.955
+  },
+  {
+   "word": "devam",
+   "start": 38.32,
+   "end": 38.56,
+   "prob": 0.993
+  },
+  {
+   "word": "ediyor.",
+   "start": 38.56,
+   "end": 38.88,
+   "prob": 0.998
+  },
+  {
+   "word": "Birisi",
+   "start": 39.5,
+   "end": 39.92,
+   "prob": 0.944
+  },
+  {
+   "word": "mesajına",
+   "start": 39.92,
+   "end": 40.4,
+   "prob": 0.995
+  },
+  {
+   "word": "cevap",
+   "start": 40.4,
+   "end": 40.72,
+   "prob": 0.984
+  },
+  {
+   "word": "vermediğinde",
+   "start": 40.72,
+   "end": 41.46,
+   "prob": 0.984
+  },
+  {
+   "word": "hemen",
+   "start": 41.46,
+   "end": 41.92,
+   "prob": 0.947
+  },
+  {
+   "word": "kötü",
+   "start": 41.92,
+   "end": 42.24,
+   "prob": 0.993
+  },
+  {
+   "word": "ihtimalleri",
+   "start": 42.24,
+   "end": 42.9,
+   "prob": 0.973
+  },
+  {
+   "word": "düşünmen,",
+   "start": 42.9,
+   "end": 43.4,
+   "prob": 0.986
+  },
+  {
+   "word": "geçmişte",
+   "start": 43.8,
+   "end": 44.24,
+   "prob": 0.994
+  },
+  {
+   "word": "yaptığın",
+   "start": 44.24,
+   "end": 44.62,
+   "prob": 0.953
+  },
+  {
+   "word": "bir",
+   "start": 44.62,
+   "end": 44.76,
+   "prob": 0.991
+  },
+  {
+   "word": "hatayı",
+   "start": 44.76,
+   "end": 45.14,
+   "prob": 0.985
+  },
+  {
+   "word": "defalarca",
+   "start": 45.14,
+   "end": 45.92,
+   "prob": 0.994
+  },
+  {
+   "word": "hatırlaman,",
+   "start": 45.92,
+   "end": 46.52,
+   "prob": 0.991
+  },
+  {
+   "word": "bunların",
+   "start": 46.78,
+   "end": 47.22,
+   "prob": 0.983
+  },
+  {
+   "word": "hepsi",
+   "start": 47.22,
+   "end": 47.98,
+   "prob": 0.997
+  },
+  {
+   "word": "zihninin",
+   "start": 47.98,
+   "end": 48.5,
+   "prob": 0.913
+  },
+  {
+   "word": "seni",
+   "start": 48.5,
+   "end": 48.8,
+   "prob": 0.967
+  },
+  {
+   "word": "olası",
+   "start": 48.8,
+   "end": 49.28,
+   "prob": 0.985
+  },
+  {
+   "word": "tehlikelere",
+   "start": 49.28,
+   "end": 49.86,
+   "prob": 0.982
+  },
+  {
+   "word": "karşı",
+   "start": 49.86,
+   "end": 50.14,
+   "prob": 0.999
+  },
+  {
+   "word": "hazırlama",
+   "start": 50.14,
+   "end": 50.7,
+   "prob": 0.995
+  },
+  {
+   "word": "çabasının",
+   "start": 50.7,
+   "end": 51.14,
+   "prob": 0.966
+  },
+  {
+   "word": "bir",
+   "start": 51.14,
+   "end": 51.4,
+   "prob": 0.968
+  },
+  {
+   "word": "parçası",
+   "start": 51.4,
+   "end": 51.86,
+   "prob": 0.997
+  },
+  {
+   "word": "olabilir.",
+   "start": 51.86,
+   "end": 52.2,
+   "prob": 0.997
+  },
+  {
+   "word": "Fakat",
+   "start": 52.76,
+   "end": 53.22,
+   "prob": 0.708
+  },
+  {
+   "word": "unutmaman",
+   "start": 53.22,
+   "end": 53.8,
+   "prob": 0.929
+  },
+  {
+   "word": "gereken",
+   "start": 53.8,
+   "end": 54.32,
+   "prob": 0.998
+  },
+  {
+   "word": "bir",
+   "start": 54.32,
+   "end": 54.46,
+   "prob": 0.994
+  },
+  {
+   "word": "şey",
+   "start": 54.46,
+   "end": 54.62,
+   "prob": 0.969
+  },
+  {
+   "word": "var.",
+   "start": 54.62,
+   "end": 54.84,
+   "prob": 0.992
+  },
+  {
+   "word": "Aklına",
+   "start": 55.3,
+   "end": 55.78,
+   "prob": 0.995
+  },
+  {
+   "word": "gelen",
+   "start": 55.78,
+   "end": 56.06,
+   "prob": 0.995
+  },
+  {
+   "word": "her",
+   "start": 56.06,
+   "end": 56.36,
+   "prob": 0.981
+  },
+  {
+   "word": "kötü",
+   "start": 56.36,
+   "end": 56.6,
+   "prob": 0.988
+  },
+  {
+   "word": "düşünce",
+   "start": 56.6,
+   "end": 57.16,
+   "prob": 0.997
+  },
+  {
+   "word": "gerçek",
+   "start": 57.16,
+   "end": 57.66,
+   "prob": 0.935
+  },
+  {
+   "word": "değildir.",
+   "start": 57.66,
+   "end": 58.34,
+   "prob": 0.999
+  },
+  {
+   "word": "Bazen",
+   "start": 58.82,
+   "end": 59.3,
+   "prob": 0.996
+  },
+  {
+   "word": "beynin",
+   "start": 59.3,
+   "end": 59.7,
+   "prob": 0.906
+  },
+  {
+   "word": "seni",
+   "start": 59.7,
+   "end": 59.86,
+   "prob": 0.995
+  },
+  {
+   "word": "korumaya",
+   "start": 59.86,
+   "end": 60.3,
+   "prob": 0.998
+  },
+  {
+   "word": "çalışırken",
+   "start": 60.3,
+   "end": 60.94,
+   "prob": 0.997
+  },
+  {
+   "word": "henüz",
+   "start": 60.94,
+   "end": 61.6,
+   "prob": 0.939
+  },
+  {
+   "word": "yaşanmamış",
+   "start": 61.6,
+   "end": 62.22,
+   "prob": 0.99
+  },
+  {
+   "word": "sorunları",
+   "start": 62.22,
+   "end": 62.68,
+   "prob": 0.995
+  },
+  {
+   "word": "bile",
+   "start": 62.68,
+   "end": 62.84,
+   "prob": 0.998
+  },
+  {
+   "word": "sana",
+   "start": 62.84,
+   "end": 63.1,
+   "prob": 0.997
+  },
+  {
+   "word": "yaşatır.",
+   "start": 63.1,
+   "end": 63.62,
+   "prob": 0.991
+  }
+ ]
+}
